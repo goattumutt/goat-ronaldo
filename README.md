@@ -1,2 +1,2 @@
 # goat-ronaldo
-Làm trắc nghiệm trên python
+làm tính toán cộng trừ nhân chia trên python
